@@ -15,8 +15,14 @@ fun main(args: Array<String>) {
             counts[id] = 1
     }
 
-    val part1 = counts.entries.sortedByDescending { it.value }.map { e -> e.key }.take(3).reduce(Int::times)
-    val part2 = counts.entries.sortedBy { it.value }.map { e -> e.key }.take(3).reduce(Int::times)
+    val part1 = counts.entries.sortedByDescending { it.value }
+        .map { e -> e.key }
+        .take(3)
+        .reduce(Int::times)
+    val part2 = counts.entries.sortedBy { it.value }
+        .map { e -> e.key }
+        .take(3)
+        .reduce(Int::times)
 
     println(part1)
     println(part2)
